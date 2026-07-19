@@ -1,0 +1,8 @@
+# Local tooling — not part of the website
+.venv/
+.idea/
+.claude/
+main.py
+
+# Full-size photo backups — the site uses the compressed copies in images/
+images/originals/
